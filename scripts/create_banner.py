@@ -12,8 +12,6 @@ OUTPUT = ROOT / "assets" / "profile-banner.gif"
 FONT = "/System/Library/Fonts/Supplemental/Arial Bold.ttf"
 WIDTH, HEIGHT = 1370, 700
 FRAME_COUNT = 20
-CARD_MARGIN = 16
-CARD_RADIUS = 42
 
 
 def text_mask(label, position, font):
@@ -36,38 +34,6 @@ def dark_background():
     ImageDraw.Draw(glow).ellipse((700, 15, 1500, 680), fill=(16, 36, 64))
     glow = glow.filter(ImageFilter.GaussianBlur(145))
     return Image.blend(image, glow, 0.22)
-
-
-def rounded_card(frame):
-    canvas_size = (WIDTH + CARD_MARGIN * 2, HEIGHT + CARD_MARGIN * 2)
-    card_box = (CARD_MARGIN, CARD_MARGIN, CARD_MARGIN + WIDTH - 1, CARD_MARGIN + HEIGHT - 1)
-
-    shadow = Image.new("RGBA", canvas_size)
-    ImageDraw.Draw(shadow).rounded_rectangle(
-        (CARD_MARGIN + 7, CARD_MARGIN + 10, card_box[2] + 7, card_box[3] + 10),
-        radius=CARD_RADIUS,
-        fill=(0, 0, 0, 170),
-    )
-    shadow = shadow.filter(ImageFilter.GaussianBlur(7))
-
-    mask = Image.new("L", (WIDTH, HEIGHT))
-    ImageDraw.Draw(mask).rounded_rectangle(
-        (0, 0, WIDTH - 1, HEIGHT - 1), radius=CARD_RADIUS, fill=255
-    )
-    canvas = shadow
-    canvas.paste(frame, (CARD_MARGIN, CARD_MARGIN), mask)
-    ImageDraw.Draw(canvas).rounded_rectangle(
-        card_box, radius=CARD_RADIUS, outline=(91, 184, 208, 255), width=3
-    )
-
-    # GIF transparency makes all four rounded corners visible on either GitHub theme.
-    opaque = Image.new("RGB", canvas_size, "#071321")
-    alpha = canvas.getchannel("A")
-    opaque.paste(canvas, mask=alpha)
-    indexed = opaque.quantize(colors=255, method=Image.Quantize.MEDIANCUT)
-    indexed.paste(255, mask=alpha.point(lambda value: 255 if value < 128 else 0))
-    indexed.info["transparency"] = 255
-    return indexed
 
 
 def banner_frame(index, stars, background, name_masks):
@@ -102,7 +68,7 @@ def banner_frame(index, stars, background, name_masks):
         fill="#ffffff",
     )
 
-    return rounded_card(image)
+    return image.quantize(colors=256, method=Image.Quantize.MEDIANCUT)
 
 
 def main():
@@ -119,7 +85,7 @@ def main():
     OUTPUT.parent.mkdir(exist_ok=True)
     frames[0].save(
         OUTPUT, save_all=True, append_images=frames[1:], duration=120,
-        loop=0, optimize=True, disposal=2, transparency=255,
+        loop=0, optimize=True, disposal=2,
     )
     print(f"Created {OUTPUT}")
 
