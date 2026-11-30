@@ -64,9 +64,6 @@ def banner_frame(index, stars, background, name_masks):
     draw.text((77, 420), "BSc (Hons) in Information Technology", font=degree_font, fill="#ffffff")
     draw.text((77, 486), "Specializing in Artificial Intelligence", font=degree_font, fill="#ffffff")
 
-    # The progress trace gently grows and returns as the GIF loops.
-    length = int(125 + 45 * (sin(phase) + 1) / 2)
-    draw.rounded_rectangle((78, 567, 78 + length, 571), radius=2, fill="#15d8ee")
     return image.quantize(colors=256, method=Image.Quantize.MEDIANCUT)
 
 
