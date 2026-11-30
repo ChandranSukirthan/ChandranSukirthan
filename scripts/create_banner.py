@@ -10,7 +10,7 @@ from PIL import Image, ImageDraw, ImageFilter, ImageFont
 ROOT = Path(__file__).resolve().parents[1]
 OUTPUT = ROOT / "assets" / "profile-banner.gif"
 FONT = "/System/Library/Fonts/Supplemental/Arial Bold.ttf"
-WIDTH, HEIGHT = 1370, 610
+WIDTH, HEIGHT = 1370, 700
 FRAME_COUNT = 20
 
 
@@ -31,7 +31,7 @@ def dark_background():
         draw.line((0, y, WIDTH, y), fill=color)
 
     glow = Image.new("RGB", (WIDTH, HEIGHT))
-    ImageDraw.Draw(glow).ellipse((700, 15, 1500, 580), fill=(16, 36, 64))
+    ImageDraw.Draw(glow).ellipse((700, 15, 1500, 680), fill=(16, 36, 64))
     glow = glow.filter(ImageFilter.GaussianBlur(145))
     return Image.blend(image, glow, 0.22)
 
@@ -61,6 +61,12 @@ def banner_frame(index, stars, background, name_masks):
     degree_font = ImageFont.truetype(FONT, 49)
     draw.text((77, 420), "BSc (Hons) in Information Technology", font=degree_font, fill="#ffffff")
     draw.text((77, 486), "Specializing in Artificial Intelligence", font=degree_font, fill="#ffffff")
+    draw.text(
+        (77, 583),
+        "AI | Machine Learning | Software Engineering",
+        font=ImageFont.truetype(FONT, 54),
+        fill="#ffffff",
+    )
 
     return image.quantize(colors=256, method=Image.Quantize.MEDIANCUT)
 
