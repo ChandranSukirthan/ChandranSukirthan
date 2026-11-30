@@ -1,7 +1,5 @@
 <img src="assets/profile-banner.gif" width="100%" alt="Animated dark blue banner: Hello, I'm Sukirthan Chandrakumar. BSc (Hons) in Information Technology, specializing in Artificial Intelligence." />
 
-<a href="assets/github-greeting.mp4"><img align="right" src="assets/github-greeting.gif" width="210" alt="Play Sukirthan’s spoken GitHub greeting" /></a>
-
 ## About me
 
 I am an IT undergraduate specializing in Artificial Intelligence, passionate about AI, Machine Learning, and full-stack development. I am currently seeking an AI/ML Engineering Internship to apply my skills, gain real-world experience, and grow as an AI/ML engineer.
