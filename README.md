@@ -4,6 +4,37 @@
 
 I am an IT undergraduate specializing in Artificial Intelligence, passionate about AI, Machine Learning, and full-stack development. I am currently seeking an AI/ML Engineering Internship to apply my skills, gain real-world experience, and grow as an AI/ML engineer.
 
+## ⚡ What I Do
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🤖 Artificial Intelligence</h3>
+      <ul>
+        <li>Machine Learning</li>
+        <li>Deep Learning</li>
+        <li>Computer Vision</li>
+        <li>Transfer Learning</li>
+        <li>Generative AI</li>
+        <li>RAG Systems</li>
+        <li>AI Agents</li>
+      </ul>
+    </td>
+    <td width="50%" valign="top">
+      <h3>💻 Software Engineering</h3>
+      <ul>
+        <li>Backend Development</li>
+        <li>REST APIs</li>
+        <li>Full-Stack Applications</li>
+        <li>Database Design</li>
+        <li>Authentication</li>
+        <li>System Architecture</li>
+        <li>Software Engineering</li>
+      </ul>
+    </td>
+  </tr>
+</table>
+
 ## Technologies
 
 ### 🎨 Frontend & Mobile
