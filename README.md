@@ -37,10 +37,34 @@ I am an IT undergraduate specializing in Artificial Intelligence, passionate abo
 
 ## Technologies
 
+### 🧠 AI & Machine Learning
+
+#### 🤖 Core AI
+
+<img src="https://skillicons.dev/icons?i=py,pytorch,sklearn&amp;theme=dark" alt="Python, PyTorch, scikit-learn" height="64" />
+
+`Machine Learning` · `Deep Learning` · `Computer Vision` · `Transfer Learning`
+
+#### 🧩 Generative AI & Agentic AI
+
+<img src="https://skillicons.dev/icons?i=py&amp;theme=dark" alt="Python" height="64" />
+
+`LangChain` · `LangGraph` · `RAG` · `LLMs` · `Embeddings` · `Vector Search` · `AI Agents`
+
+---
+
+### 💻 Software Development
+
+<img src="https://skillicons.dev/icons?i=java,spring,react,nodejs,express,fastapi&amp;theme=dark" alt="Java, Spring Boot, React, Node.js, Express.js, FastAPI" height="64" />
+
+`Java` · `Spring Boot` · `React` · `Node.js` · `Express.js` · `FastAPI`
+
+`REST APIs` · `Backend Development` · `Full-Stack Development`
+
+---
+
 ### 🎨 Frontend & Mobile
 
 <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" alt="React Native" width="48" height="48" />&nbsp;&nbsp;<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/expo/expo-original.svg" alt="Expo" width="48" height="48" />&nbsp;&nbsp;<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/flutter/flutter-original.svg" alt="Flutter" width="48" height="48" />
 
 React Native · Expo · Flutter
-
-<!-- Add the other technology groups after Sukirthan provides his confirmed list. -->
