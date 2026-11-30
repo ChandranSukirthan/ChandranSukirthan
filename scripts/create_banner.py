@@ -49,9 +49,7 @@ def banner_frame(index, stars, background, name_masks):
     offset = int(34 * sin(phase))
     draw.line((715 + offset, 602, 1100 + offset, 351), fill="#0a4259", width=2)
     draw.line((1000 - offset, 542, 1250 - offset, 384), fill="#0a384d", width=1)
-    draw.rounded_rectangle((76, 66, 143 + int(10 * sin(phase)), 70), radius=2, fill="#16dff6")
-
-    draw.text((158, 48), "HELLO, I’M", font=ImageFont.truetype(FONT, 34), fill="#ffffff")
+    draw.text((76, 48), "HELLO, I’M", font=ImageFont.truetype(FONT, 34), fill="#ffffff")
 
     # Keep every line of text solid white against the darker shade.
     for mask in name_masks:
@@ -71,7 +69,7 @@ def main():
     rng = random.Random(17)
     stars = [(rng.randrange(WIDTH), rng.randrange(HEIGHT), rng.choice((2, 2, 3, 5, 7)))
              for _ in range(105)]
-    name_font = ImageFont.truetype(FONT, 116)
+    name_font = ImageFont.truetype(FONT, 104)
     name_masks = [
         text_mask("Sukirthan", (75, 126), name_font),
         text_mask("Chandrakumar", (75, 253), name_font),

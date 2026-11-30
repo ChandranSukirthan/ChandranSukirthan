@@ -1,5 +1,7 @@
 <img src="assets/profile-banner.gif" width="100%" alt="Animated dark blue banner: Hello, I'm Sukirthan Chandrakumar. BSc (Hons) in Information Technology, specializing in Artificial Intelligence." />
 
+<img src="assets/role-strip.png" width="100%" alt="AI | Machine Learning | Software Engineering" />
+
 ## About me
 
 I am an IT undergraduate specializing in Artificial Intelligence, passionate about AI, Machine Learning, and full-stack development. I am currently seeking an AI/ML Engineering Internship to apply my skills, gain real-world experience, and grow as an AI/ML engineer.
