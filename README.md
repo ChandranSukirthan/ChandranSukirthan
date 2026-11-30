@@ -1,4 +1,4 @@
-<img src="assets/profile-banner.gif" width="100%" alt="Animated dark blue banner: Hello, I'm Sukirthan Chandrakumar. BSc (Hons) in Information Technology, specializing in Artificial Intelligence. AI | Machine Learning | Software Engineering." />
+<img src="assets/profile-banner-square.gif" width="100%" alt="Animated dark blue banner with square corners: Hello, I'm Sukirthan Chandrakumar. BSc (Hons) in Information Technology, specializing in Artificial Intelligence. AI | Machine Learning | Software Engineering." />
 
 ## About me
 

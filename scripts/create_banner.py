@@ -8,7 +8,7 @@ from PIL import Image, ImageDraw, ImageFilter, ImageFont
 
 
 ROOT = Path(__file__).resolve().parents[1]
-OUTPUT = ROOT / "assets" / "profile-banner.gif"
+OUTPUT = ROOT / "assets" / "profile-banner-square.gif"
 FONT = "/System/Library/Fonts/Supplemental/Arial Bold.ttf"
 WIDTH, HEIGHT = 1370, 700
 FRAME_COUNT = 20
