@@ -55,7 +55,7 @@ I am an IT undergraduate specializing in Artificial Intelligence, passionate abo
 
 ### 💻 Software Development
 
-<img src="https://skillicons.dev/icons?i=java,spring,react,nodejs,express,fastapi,flutter&amp;theme=dark" alt="Java, Spring Boot, React, Node.js, Express.js, FastAPI, Flutter" height="64" />&nbsp;&nbsp;<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/expo/expo-original.svg" alt="Expo" width="64" height="64" />
+<img src="https://skillicons.dev/icons?i=java,spring,react,nodejs,express,fastapi,flutter&amp;theme=dark" alt="Java, Spring Boot, React, Node.js, Express.js, FastAPI, Flutter" height="64" />&nbsp;&nbsp;<img src="assets/expo-skill.svg" alt="Expo" width="64" height="64" />
 
 `Java` · `Spring Boot` · `React` · `Node.js` · `Express.js` · `FastAPI` · `Flutter` · `Expo`
 
