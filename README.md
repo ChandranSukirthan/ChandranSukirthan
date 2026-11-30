@@ -55,16 +55,24 @@ I am an IT undergraduate specializing in Artificial Intelligence, passionate abo
 
 ### 💻 Software Development
 
-<img src="https://skillicons.dev/icons?i=java,spring,react,nodejs,express,fastapi&amp;theme=dark" alt="Java, Spring Boot, React, Node.js, Express.js, FastAPI" height="64" />
+<img src="https://skillicons.dev/icons?i=java,spring,react,nodejs,express,fastapi,flutter&amp;theme=dark" alt="Java, Spring Boot, React, Node.js, Express.js, FastAPI, Flutter" height="64" />&nbsp;&nbsp;<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/expo/expo-original.svg" alt="Expo" width="64" height="64" />
 
-`Java` · `Spring Boot` · `React` · `Node.js` · `Express.js` · `FastAPI`
+`Java` · `Spring Boot` · `React` · `Node.js` · `Express.js` · `FastAPI` · `Flutter` · `Expo`
 
 `REST APIs` · `Backend Development` · `Full-Stack Development`
 
 ---
 
-### 🎨 Frontend & Mobile
+### 🗄️ Databases
 
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" alt="React Native" width="48" height="48" />&nbsp;&nbsp;<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/expo/expo-original.svg" alt="Expo" width="48" height="48" />&nbsp;&nbsp;<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/flutter/flutter-original.svg" alt="Flutter" width="48" height="48" />
+<img src="https://skillicons.dev/icons?i=mysql,mongodb&amp;theme=dark" alt="MySQL, MongoDB" height="64" />
 
-React Native · Expo · Flutter
+`MySQL` · `MongoDB` · `JPA` · `Hibernate`
+
+---
+
+### 🛠️ Tools & Technologies
+
+<img src="https://skillicons.dev/icons?i=git,github,vscode&amp;theme=dark" alt="Git, GitHub, VS Code" height="64" />
+
+`Git` · `GitHub` · `Jupyter` · `Google Colab` · `VS Code`
